@@ -13,7 +13,9 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Description
 import androidx.compose.material.icons.filled.Language
+import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material3.Card
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -35,6 +37,9 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 private const val DEVELOPER_URL = "https://www.tertiaryinfotech.com"
+// The company pages cover every Tertiary Infotech app.
+private const val PRIVACY_URL = "https://www.tertiaryinfotech.com/privacy"
+private const val TERMS_URL = "https://www.tertiaryinfotech.com/terms"
 private const val DATA_SOURCE_URL = "https://open-meteo.com"
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -50,7 +55,7 @@ fun AboutScreen() {
             Card {
                 Column(Modifier.fillMaxWidth().padding(16.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("Tertiary Weather", fontWeight = FontWeight.Bold, fontSize = 20.sp)
+                    Text("LahLah Weather", fontWeight = FontWeight.Bold, fontSize = 20.sp)
                     Text(
                         "Search any city — or use your current location — to see live " +
                             "weather and local time. World Time shows the time and weather in " +
@@ -86,6 +91,18 @@ fun AboutScreen() {
                         Icon(Icons.Filled.Language, null, Modifier.size(18.dp))
                         Spacer(Modifier.width(8.dp))
                         Text("tertiaryinfotech.com", textDecoration = TextDecoration.Underline)
+                    }
+                    Row(Modifier.fillMaxWidth().clickable { uri.openUri(PRIVACY_URL) },
+                        verticalAlignment = Alignment.CenterVertically) {
+                        Icon(Icons.Filled.PrivacyTip, null, Modifier.size(18.dp))
+                        Spacer(Modifier.width(8.dp))
+                        Text("Privacy Policy", textDecoration = TextDecoration.Underline)
+                    }
+                    Row(Modifier.fillMaxWidth().clickable { uri.openUri(TERMS_URL) },
+                        verticalAlignment = Alignment.CenterVertically) {
+                        Icon(Icons.Filled.Description, null, Modifier.size(18.dp))
+                        Spacer(Modifier.width(8.dp))
+                        Text("Terms of Use", textDecoration = TextDecoration.Underline)
                     }
                 }
             }

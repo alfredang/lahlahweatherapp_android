@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.7] — 2026-12-25 · versionCode 9
+
+### Changed
+- Tertiary Weather is now LahLah Weather, with a new name and a new app icon. Your cities and settings stay as they are
+- About now links to the Privacy Policy and Terms of Use
+
+### Play submission
+- Production track, submitted 2026-12-25. New store name, icon, feature graphic and description (`store/listing.json`).
+
 ## [1.6.2] — 2026-12-06 · versionCode 8
 
 ### Changed

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish a Tertiary Weather Android release through the Google Play Developer API.
+"""Publish a LahLah Weather Android release through the Google Play Developer API.
 
 One edit: store listing text (store/listing.json, when present), icon + feature
 graphic + phone screenshots (play-assets/), the signed AAB, and a track release

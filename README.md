@@ -1,10 +1,12 @@
-# Tertiary Weather (Android)
+# LahLah Weather (Android)
+
+<img src="play-assets/icon-512.png" alt="LahLah Weather app icon" width="96">
 
 <p><a href="https://play.google.com/store/apps/details?id=com.tertiaryinfotech.tertiaryweatherapp"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a></p>
 
 A native **Android** weather app built with **Jetpack Compose** and **Material 3** — the
-Android twin of the iOS [Tertiary Weather](https://apps.apple.com/us/app/tertiary-weather/id6785375222)
-app. Search any city (or use your current location), pull live conditions from the free
+Android twin of the iOS [LahLah Weather](https://apps.apple.com/app/id6785375222)
+app ([source](https://github.com/alfredang/lahlahweatherapp)), called *Tertiary Weather* up to version 1.6.2. Search any city (or use your current location), pull live conditions from the free
 **[Open-Meteo](https://open-meteo.com)** API, and find eateries, attractions and train stations
 near you or in any city you travel to on a Google Map — behind a clean Material bottom navigation.
 
@@ -43,6 +45,10 @@ near you or in any city you travel to on a Google Map — behind a clean Materia
   cards in Light, dark blue (`#0B1733`) pages with navy cards in Dark (`Theme.kt` colour
   schemes) — and the status-bar icons follow the choice.
 
+- ℹ️ **About** — privacy policy, terms, data sources and version.
+- 🟠 **LahLah family icon** — drawn by `scripts/make_icon.swift` in the iOS repo, with a
+  monochrome layer for themed icons.
+
 ## Tech Stack
 
 | Layer | Choice |
@@ -66,7 +72,7 @@ near you or in any city you travel to on a Google Map — behind a clean Materia
 
 # Publish to Google Play (shared service account, corporate developer account)
 python3 scripts/play_release.py --track production --dry-run   # validate only
-python3 scripts/play_release.py --track production             # upload AAB + screenshots, notes from CHANGELOG.md
+python3 scripts/play_release.py --track production             # upload AAB, store/listing.json text and graphics, notes from CHANGELOG.md
 python3 scripts/play_release.py --status
 ```
 
