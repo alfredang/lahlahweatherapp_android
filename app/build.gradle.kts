@@ -26,8 +26,8 @@ android {
         applicationId = "com.tertiaryinfotech.tertiaryweatherapp"
         minSdk = 26
         targetSdk = 36
-        versionCode = 9
-        versionName = "1.7"
+        versionCode = 10
+        versionName = "1.8"
         vectorDrawables { useSupportLibrary = true }
         manifestPlaceholders["MAPS_API_KEY"] = mapsApiKey
     }

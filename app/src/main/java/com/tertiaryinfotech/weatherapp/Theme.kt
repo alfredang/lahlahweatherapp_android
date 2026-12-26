@@ -11,23 +11,31 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Color
 
-private val SkyBlue = Color(0xFF2E7CF0)
+private val Ink = Color(0xFF1C1B19)
+private val Paper = Color(0xFFF3F1EB)
 
-// Light blue pages / white cards in Light; dark blue pages / navy cards in Dark
-// (same palette as the iOS app). Cards use surfaceContainerHighest.
+// LahLah Ember, the look the LahLah apps share (same palette as the iOS app): warm paper pages
+// with white cards in Light, warm charcoal in Dark, and one ember accent.
+// Cards use surfaceContainerHighest.
 private val LightColors = lightColorScheme(
-    primary = SkyBlue,
+    primary = Color(0xFFB24A18),              // deep ember: readable as text and under white text
     onPrimary = Color.White,
-    primaryContainer = Color(0xFFD8E7FD),
-    onPrimaryContainer = Color(0xFF0B2A5C),
-    secondaryContainer = Color(0xFFC9DEFC),   // selected tab / segment: blue, not lilac
-    onSecondaryContainer = Color(0xFF0B2A5C),
-    // Secondary text: darker than Material's default grey, readable on white cards.
-    onSurfaceVariant = Color(0xFF45526A),
-    outlineVariant = Color(0x0F1A4066),   // hairline card edge in Light
-    background = Color(0xFFE2EFFF),
-    surface = Color(0xFFE2EFFF),       // top app bars sit on the page colour
-    surfaceVariant = Color(0xFFE2EFFF),
+    primaryContainer = Color(0xFFFBE3D7),
+    onPrimaryContainer = Color(0xFF5E2508),
+    secondary = Color(0xFF6B6961),
+    onSecondary = Color.White,
+    secondaryContainer = Color(0xFFFBE3D7),   // selected tab / segment
+    onSecondaryContainer = Color(0xFF5E2508),
+    tertiary = Color(0xFF9A6200),
+    onTertiary = Color.White,
+    background = Paper,
+    onBackground = Ink,
+    surface = Paper,                          // top app bars sit on the page colour
+    onSurface = Ink,
+    surfaceVariant = Paper,
+    onSurfaceVariant = Color(0xFF6B6961),
+    outline = Color(0xFF8C887D),
+    outlineVariant = Color(0xFFE4E0D6),       // hairline card edge
     surfaceContainerLowest = Color.White,
     surfaceContainerLow = Color.White,
     surfaceContainer = Color.White,
@@ -36,23 +44,29 @@ private val LightColors = lightColorScheme(
 )
 
 private val DarkColors = darkColorScheme(
-    primary = Color(0xFF8FB8F8),
-    onPrimary = Color(0xFF0B2A5C),
-    primaryContainer = Color(0xFF1E4380),
-    onPrimaryContainer = Color(0xFFD8E7FD),
-    secondaryContainer = Color(0xFF2A4C8C),
-    onSecondaryContainer = Color(0xFFD8E7FD),
-    // Secondary text: brighter than Material's default, readable on navy cards.
-    onSurfaceVariant = Color(0xFFD5DFF2),
-    outlineVariant = Color(0x29B3D9FF),   // soft light-blue card edge in Dark
-    background = Color(0xFF0B1733),
-    surface = Color(0xFF0B1733),
-    surfaceVariant = Color(0xFF1C3160),
-    surfaceContainerLowest = Color(0xFF0B1733),
-    surfaceContainerLow = Color(0xFF122244),
-    surfaceContainer = Color(0xFF16284D),
-    surfaceContainerHigh = Color(0xFF1A2D55),
-    surfaceContainerHighest = Color(0xFF1E3461),   // cards: lighter than the page
+    primary = Color(0xFFF2935F),
+    onPrimary = Ink,
+    primaryContainer = Color(0xFF5A3420),
+    onPrimaryContainer = Color(0xFFFFD9C6),
+    secondary = Color(0xFFB3AFA5),
+    onSecondary = Ink,
+    secondaryContainer = Color(0xFF5A3420),
+    onSecondaryContainer = Color(0xFFFFD9C6),
+    tertiary = Color(0xFFF2B155),
+    onTertiary = Ink,
+    background = Ink,
+    onBackground = Paper,
+    surface = Ink,
+    onSurface = Paper,
+    surfaceVariant = Color(0xFF383530),
+    onSurfaceVariant = Color(0xFFB3AFA5),
+    outline = Color(0xFF8C887D),
+    outlineVariant = Color(0xFF45423D),
+    surfaceContainerLowest = Ink,
+    surfaceContainerLow = Color(0xFF262421),
+    surfaceContainer = Color(0xFF262421),
+    surfaceContainerHigh = Color(0xFF2D2B28),
+    surfaceContainerHighest = Color(0xFF2D2B28),   // cards: lighter than the page
 )
 
 /** The user's theme choice. Light is the default. */

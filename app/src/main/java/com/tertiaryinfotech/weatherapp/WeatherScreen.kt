@@ -60,7 +60,6 @@ import androidx.compose.runtime.produceState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
@@ -104,17 +103,7 @@ fun WeatherScreen(vm: WeatherViewModel = viewModel()) {
         }
     }
 
-    val result = (state as? WeatherUiState.Loaded)?.result
-    // Light/dark follows the app theme (light blue / dark blue), like every other tab.
-    val dark = MaterialTheme.colorScheme.background.luminance() < 0.5f
-    // Dark: always deep navy (the app's dark blue). Grey "overcast night" tones sat
-    // too close to the navy cards and washed them out.
-    val sky = Brush.verticalGradient(
-        if (dark) listOf(Color(0xFF070F26), Color(0xFF0E1B3B))
-        else skyColors(result?.current?.weatherCode, isDay = true),
-    )
-
-    Box(Modifier.fillMaxSize().background(sky)) {
+    Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         Column(
             Modifier
                 .fillMaxSize()
@@ -147,7 +136,7 @@ fun WeatherScreen(vm: WeatherViewModel = viewModel()) {
                 is WeatherUiState.Loading -> Box(
                     Modifier.fillMaxWidth().height(180.dp),
                     contentAlignment = Alignment.Center,
-                ) { CircularProgressIndicator(color = Color.White) }
+                ) { CircularProgressIndicator() }
                 is WeatherUiState.Failed -> ErrorCard(s.message)
                 is WeatherUiState.Loaded -> WeatherCard(s.result)
             }
@@ -253,12 +242,12 @@ private fun IdleHint() {
     ) {
         Icon(
             Icons.Filled.WaterDrop, contentDescription = null,
-            tint = Color.White, modifier = Modifier.size(52.dp),
+            tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(52.dp),
         )
         Text(
             "Search for a place — or tap the location icon — to see its weather " +
                 "and local time.",
-            color = Color.White.copy(alpha = 0.9f),
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center,
         )
     }

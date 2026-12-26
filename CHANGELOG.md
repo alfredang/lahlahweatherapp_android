@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8] — 2026-12-27 · versionCode 10
+
+### Changed
+- The LahLah look: warm paper, dark ink and one ember accent, in light and dark. The city banner stays
+
+### Play submission
+- Production track, submitted 2026-12-27, full rollout, corporate account. New Ember phone screenshots.
+
 ## [1.7] — 2026-12-25 · versionCode 9
 
 ### Changed

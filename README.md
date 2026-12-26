@@ -35,14 +35,11 @@ near you or in any city you travel to on a Google Map — behind a clean Materia
   **Earth view** (satellite + road names) and open **Street View** in Google Maps for a place or
   the map centre. Tap a place for walking directions or Street View.
 - 🧭 **Material bottom navigation** — Weather, World Time, Nearby, Feedback (→ WhatsApp), and About.
-- 🌦️ **Weather-concept theme** — a dynamic sky-gradient background that matches the current
-  condition (clear/cloudy/rain/snow/storm), using the day palette in Light and the night
-  palette in Dark.
 - 🏙️ **Hero banner** — a colourful city-view illustration (sun, clouds, skyline) heads the
   Weather tab (`res/drawable-nodpi/hero_city.png`, source art in the iOS repo's `art/`).
 - 🌓 **Light / Dark / System theme** — chosen in About, Light by default (SharedPreferences
-  `settings/appearance`); every screen follows it — light blue (`#E2EFFF`) pages with white
-  cards in Light, dark blue (`#0B1733`) pages with navy cards in Dark (`Theme.kt` colour
+  `settings/appearance`); every screen follows it, in the LahLah Ember colours — warm paper (`#F3F1EB`) pages with white
+  cards in Light, warm near-black (`#1C1B19`) pages with `#2D2B28` cards in Dark, one ember accent (`Theme.kt` colour
   schemes) — and the status-bar icons follow the choice.
 
 - ℹ️ **About** — privacy policy, terms, data sources and version.
